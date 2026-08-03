@@ -3,7 +3,7 @@
 Data analysis project exploring 65 years of Greek demographic data: births, deaths, fertility, migration, and the geography of population ageing.
 
 **📊 Interactive dashboard:** [Tableau Public](https://public.tableau.com/views/GreecesDemographicDecline19602025/Demographics_GR)
-**📝 Article (Greek):** https://www.linkedin.com/pulse/το-δημογραφικό-της-ελλάδας-μια-ανάλυση-των-τελευταίων-kolovos-aeusf/
+**Article (Greek):** [LinkedIn](https://www.linkedin.com/pulse/το-δημογραφικό-της-ελλάδας-μια-ανάλυση-των-τελευταίων-kolovos-aeusf/)
 
 — Konstantinos Kolovos · Mathematician (NTUA) · MSc Business Analytics (AUEB)
 
